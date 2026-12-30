@@ -1,4 +1,4 @@
-# proxyIP.txt - Auto-accumulated 2026-12-29T22:20:24.206356
+# proxyIP.txt - Auto-accumulated 2026-12-30T06:53:20.738379
 # Total valid IPs: 422
 # Format: IP:PORT#source
 
