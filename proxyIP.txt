@@ -1,5 +1,5 @@
-# proxyIP.txt - Auto-accumulated 2027-01-01T22:23:55.448914
-# Total valid IPs: 422
+# proxyIP.txt - Auto-accumulated 2027-01-02T06:50:23.856006
+# Total valid IPs: 423
 # Format: IP:PORT#source
 
 47.82.151.111:3128#scan
@@ -213,6 +213,7 @@
 8.220.204.215:443#verified
 149.129.255.179:3128#verified
 47.238.128.246:3128#verified
+47.119.20.8:8080#verified
 8.213.156.191:8443#verified
 47.119.22.156:3128#verified
 8.220.205.172:8080#verified
